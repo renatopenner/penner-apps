@@ -8,7 +8,6 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <script id="tailwind-config">
     tailwind.config = {
@@ -20,11 +19,11 @@
             "surface-variant": "#31353f",
             "on-secondary-container": "#00311f",
             "tertiary": "#ffc176",
-            "background": "#0f131c",
+            "background": "#070b14",
             "outline": "#87929a",
             "on-tertiary-fixed-variant": "#653e00",
             "on-primary-fixed": "#001e2c",
-            "surface-dim": "#0f131c",
+            "surface-dim": "#070b14",
             "on-secondary-fixed-variant": "#005236",
             "on-tertiary-fixed": "#2a1700",
             "surface-tint": "#7bd0ff",
@@ -43,7 +42,7 @@
             "on-surface-variant": "#bdc8d1",
             "inverse-on-surface": "#2c303a",
             "tertiary-fixed-dim": "#ffb960",
-            "surface-container-lowest": "#0a0e17",
+            "surface-container-lowest": "#070b14",
             "on-secondary-fixed": "#002113",
             "on-primary-fixed-variant": "#004c69",
             "primary-container": "#38bdf8",
@@ -52,7 +51,7 @@
             "surface-bright": "#353943",
             "surface-container-high": "#262a34",
             "on-background": "#dfe2ef",
-            "secondary-container": "#00a572",
+            "secondary-container": "#10b981",
             "on-primary-container": "#004965",
             "inverse-surface": "#dfe2ef",
             "on-surface": "#dfe2ef",
@@ -60,7 +59,7 @@
             "primary-fixed": "#c4e7ff",
             "on-error": "#690005",
             "tertiary-container": "#f1a02b",
-            "surface": "#0f131c",
+            "surface": "#070b14",
             "on-tertiary": "#472a00",
             "on-primary": "#00354a"
           },
@@ -115,38 +114,41 @@
   </script>
 <style>
     .glass-card {
-      background-color: rgba(17, 24, 39, 0.75);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
+      background-color: rgba(17, 24, 39, 0.8);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
       border: 1px solid rgba(255, 255, 255, 0.08);
       transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
     }
     .glass-card:hover {
-      border-color: rgba(56, 189, 248, 0.4);
-      box-shadow: 0 0 28px rgba(56, 189, 248, 0.08);
+      border-color: rgba(56, 189, 248, 0.45);
+      box-shadow: 0 0 32px rgba(56, 189, 248, 0.1), 0 0 18px rgba(16, 185, 129, 0.06);
+      transform: translateY(-2px);
     }
     .btn-download {
       transition: all 0.2s ease;
     }
     .btn-download:hover {
-      box-shadow: 0 0 20px rgba(16, 185, 129, 0.35);
+      box-shadow: 0 0 22px rgba(16, 185, 129, 0.4);
       transform: translateY(-1px);
     }
     .btn-download:active {
       transform: scale(0.97);
     }
-    .ambient-glow-top {
-      background: radial-gradient(ellipse 70% 50% at 50% 0%, rgba(56, 189, 248, 0.12) 0%, rgba(15, 19, 28, 0) 100%);
+    .ambient-glow-hero {
+      background:
+        radial-gradient(ellipse 55% 45% at 35% 0%, rgba(56, 189, 248, 0.16) 0%, rgba(7, 11, 20, 0) 75%),
+        radial-gradient(ellipse 50% 40% at 65% 5%, rgba(16, 185, 129, 0.12) 0%, rgba(7, 11, 20, 0) 75%);
     }
     .mono-pill {
       font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
     }
   </style>
 </head>
-<body class="bg-surface-container-lowest text-on-surface min-h-screen flex flex-col relative selection:bg-primary-container selection:text-on-primary-container">
-<div class="ambient-glow-top fixed inset-x-0 top-0 h-96 pointer-events-none z-0"></div>
+<body class="bg-[#070b14] text-on-surface min-h-screen flex flex-col relative selection:bg-primary-container selection:text-on-primary-container">
+<div class="ambient-glow-hero fixed inset-x-0 top-0 h-[520px] pointer-events-none z-0"></div>
 <!-- TopNavBar -->
-<header class="sticky top-0 z-50 w-full bg-surface-container/75 backdrop-blur-md shadow-sm">
+<header class="sticky top-0 z-50 w-full bg-[#070b14]/80 backdrop-blur-md border-b border-white/5">
 <div class="w-full max-w-7xl mx-auto px-4 md:px-8 h-16 flex items-center justify-between gap-4">
 <div class="flex items-center gap-3">
 <a class="font-headline-sm text-headline-sm font-bold text-on-surface tracking-tight flex items-center gap-2 hover:text-primary transition-colors duration-200" href="#">
@@ -154,53 +156,61 @@
 </a>
 <span class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-container/10 text-primary font-label-sm text-label-sm border border-primary-container/25">
 <span class="material-symbols-outlined text-sm" style="font-size: 14px;">verified</span>
-          Downloads Oficiais via GitHub
+          100% Oficial • GitHub Releases
         </span>
 </div>
 <div class="flex items-center gap-3">
-<a class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-surface-container-low/80 border border-primary-container/30 text-primary font-label-lg text-label-lg hover:bg-primary-container/15 hover:border-primary-container/60 transition-all duration-200 active:scale-95" href="https://github.com/renatopenner/penner-apps/releases" rel="noopener noreferrer" target="_blank">
+<a class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-surface-container-low/90 border border-primary-container/30 text-primary font-label-lg text-label-lg hover:bg-primary-container/15 hover:border-primary-container/60 transition-all duration-200 active:scale-95" href="https://github.com/renatopenner/penner-apps/releases" rel="noopener noreferrer" target="_blank">
 <span class="material-symbols-outlined text-base" style="font-size: 18px;">code</span>
-<span>GitHub Oficial</span>
+<span>Ver no GitHub</span>
 </a>
 </div>
 </div>
 </header>
 <!-- Main Content -->
 <main class="flex-1 w-full max-w-7xl mx-auto px-4 md:px-8 pt-10 pb-16 relative z-10">
-<!-- Compact & Elegant Hero Section -->
-<section class="text-center max-w-3xl mx-auto mb-10">
-<div class="inline-flex sm:hidden items-center gap-1.5 px-3 py-1 rounded-full bg-primary-container/10 text-primary font-label-sm text-label-sm border border-primary-container/25 mb-4">
-<span class="material-symbols-outlined" style="font-size: 14px;">verified</span>
-        Downloads Oficiais via GitHub
-      </div>
+<!-- Compact & Cinematic Hero Section -->
+<section class="text-center max-w-4xl mx-auto mb-10">
+<div class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-primary-container/10 text-primary font-label-sm text-label-sm border border-primary-container/25 mb-5">
+<span>✨ Instalação Plug &amp; Play — Servidor Pré-Configurado</span>
+</div>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-on-surface mb-4">
-        Baixe o PennerFlix no seu aparelho
+        Escolha o seu aparelho e dê o play
       </h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-6">
-        Todos os aplicativos já vêm com servidor e fallbacks P2P pré-configurados. Basta baixar, instalar e entrar com seu usuário e senha.
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-7">
+        Todos os aplicativos já vêm configurados de fábrica com conexão direta e fallbacks P2P automáticos.
       </p>
-<a class="inline-flex items-center gap-2 font-label-lg text-label-lg text-primary hover:text-primary-fixed transition-colors duration-200 group" href="https://github.com/renatopenner/penner-apps/releases" rel="noopener noreferrer" target="_blank">
-<span class="material-symbols-outlined" style="font-size: 18px;">deployed_code</span>
-<span class="underline decoration-primary/30 underline-offset-4 group-hover:decoration-primary">Ver todos os releases no GitHub</span>
-<span class="material-symbols-outlined transition-transform duration-200 group-hover:translate-x-0.5" style="font-size: 16px;">arrow_forward</span>
-</a>
+<!-- Mini 3-step visual bar -->
+<div class="flex flex-wrap items-center justify-center gap-2.5 md:gap-3 text-body-sm">
+<span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#111827]/80 border border-white/10 text-on-surface font-label-md">
+          1️⃣ Baixe o app oficial
+        </span>
+<span class="text-on-surface-variant/60 hidden sm:inline">→</span>
+<span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#111827]/80 border border-white/10 text-on-surface font-label-md">
+          2️⃣ Instale no aparelho
+        </span>
+<span class="text-on-surface-variant/60 hidden sm:inline">→</span>
+<span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#111827]/80 border border-white/10 text-on-surface font-label-md">
+          3️⃣ Entre com seu usuário e senha
+        </span>
+</div>
 </section>
 <!-- Category Filter Bar -->
 <section aria-label="Filtros de categoria" class="flex flex-wrap items-center justify-center gap-2.5 mb-10">
 <button class="filter-tab px-4 py-2 rounded-full font-label-lg text-label-lg transition-all duration-200 active:scale-95 bg-primary-container text-on-primary-fixed shadow-sm" data-filter="todos" type="button">
-        Todos
+        Todos (7)
       </button>
-<button class="filter-tab px-4 py-2 rounded-full font-label-lg text-label-lg transition-all duration-200 active:scale-95 bg-surface-container/75 text-on-surface-variant border border-outline-variant/30 hover:text-primary hover:border-primary-container/40" data-filter="celular" type="button">
-        Celular
+<button class="filter-tab px-4 py-2 rounded-full font-label-lg text-label-lg transition-all duration-200 active:scale-95 bg-[#111827]/80 text-on-surface-variant border border-white/10 hover:text-primary hover:border-primary-container/40" data-filter="celular" type="button">
+        📱 Celular
       </button>
-<button class="filter-tab px-4 py-2 rounded-full font-label-lg text-label-lg transition-all duration-200 active:scale-95 bg-surface-container/75 text-on-surface-variant border border-outline-variant/30 hover:text-primary hover:border-primary-container/40" data-filter="smart-tv" type="button">
-        Smart TV
+<button class="filter-tab px-4 py-2 rounded-full font-label-lg text-label-lg transition-all duration-200 active:scale-95 bg-[#111827]/80 text-on-surface-variant border border-white/10 hover:text-primary hover:border-primary-container/40" data-filter="smart-tv" type="button">
+        📺 Smart TV
       </button>
-<button class="filter-tab px-4 py-2 rounded-full font-label-lg text-label-lg transition-all duration-200 active:scale-95 bg-surface-container/75 text-on-surface-variant border border-outline-variant/30 hover:text-primary hover:border-primary-container/40" data-filter="windows" type="button">
-        Windows PC
+<button class="filter-tab px-4 py-2 rounded-full font-label-lg text-label-lg transition-all duration-200 active:scale-95 bg-[#111827]/80 text-on-surface-variant border border-white/10 hover:text-primary hover:border-primary-container/40" data-filter="windows" type="button">
+        💻 Windows PC
       </button>
-<button class="filter-tab px-4 py-2 rounded-full font-label-lg text-label-lg transition-all duration-200 active:scale-95 bg-surface-container/75 text-on-surface-variant border border-outline-variant/30 hover:text-primary hover:border-primary-container/40" data-filter="guias" type="button">
-        Guias
+<button class="filter-tab px-4 py-2 rounded-full font-label-lg text-label-lg transition-all duration-200 active:scale-95 bg-[#111827]/80 text-on-surface-variant border border-white/10 hover:text-primary hover:border-primary-container/40" data-filter="guias" type="button">
+        📄 Guias
       </button>
 </section>
 <!-- Responsive Grid of 7 Download Cards -->
@@ -209,12 +219,17 @@
 <article class="download-card glass-card rounded-xl p-6 flex flex-col justify-between gap-5" data-categories="todos celular">
 <div>
 <div class="flex items-start justify-between gap-3 mb-4">
-<div class="w-12 h-12 rounded-xl bg-primary-container/15 border border-primary-container/25 flex items-center justify-center text-primary">
-<span class="material-symbols-outlined" style="font-size: 26px;">smartphone</span>
+<div class="w-13 h-13 p-3 rounded-xl bg-emerald-500/15 border border-emerald-400/25 flex items-center justify-center text-emerald-400">
+<span class="material-symbols-outlined" style="font-size: 28px;">smartphone</span>
 </div>
-<span class="px-3 py-1 rounded-full bg-primary-container/15 text-primary font-label-sm text-label-sm">
-              Android 7+
-            </span>
+<div class="flex flex-wrap items-center justify-end gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-400/25 font-label-sm text-label-sm">
+                Recomendado
+              </span>
+<span class="px-2.5 py-1 rounded-full bg-primary-container/15 text-primary font-label-sm text-label-sm">
+                Android 7+
+              </span>
+</div>
 </div>
 <h2 class="font-title-md text-title-md text-on-surface mb-2">
             Celular Android
@@ -222,26 +237,30 @@
 <p class="font-body-md text-body-md text-on-surface-variant mb-4">
             APK assinado digitalmente, interface original intacta, entrada automática e 8 fallbacks silenciosos.
           </p>
-<div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-lowest/90 border border-outline-variant/25 text-on-surface-variant font-body-sm text-body-sm mono-pill break-all">
+<div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#070b14]/90 border border-white/10 text-on-surface-variant font-body-sm text-body-sm mono-pill break-all">
 <span class="material-symbols-outlined text-primary" style="font-size: 15px;">inventory_2</span>
 <span>PennerFlix_Mobile.apk</span>
 </div>
 </div>
-<a class="btn-download w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg bg-secondary-container text-on-secondary-fixed font-label-lg text-label-lg" href="https://github.com/renatopenner/penner-apps/releases/download/pennerflix/PennerFlix_Mobile.apk" rel="noopener noreferrer" target="_blank">
-<span class="material-symbols-outlined" style="font-size: 18px;">download</span>
-<span>Baixar do GitHub</span>
+<a class="btn-download w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-[#002113] font-label-lg text-label-lg" href="https://github.com/renatopenner/penner-apps/releases/download/pennerflix/PennerFlix_Mobile.apk" rel="noopener noreferrer" target="_blank">
+<span>⬇ Baixar Agora</span>
 </a>
 </article>
 <!-- Card 2: Android TV / Fire TV / TV Box -->
 <article class="download-card glass-card rounded-xl p-6 flex flex-col justify-between gap-5" data-categories="todos smart-tv">
 <div>
 <div class="flex items-start justify-between gap-3 mb-4">
-<div class="w-12 h-12 rounded-xl bg-primary-container/15 border border-primary-container/25 flex items-center justify-center text-primary">
-<span class="material-symbols-outlined" style="font-size: 26px;">tv</span>
+<div class="w-13 h-13 p-3 rounded-xl bg-emerald-500/15 border border-emerald-400/25 flex items-center justify-center text-emerald-400">
+<span class="material-symbols-outlined" style="font-size: 28px;">tv</span>
 </div>
-<span class="px-3 py-1 rounded-full bg-primary-container/15 text-primary font-label-sm text-label-sm">
-              Android 7+
-            </span>
+<div class="flex flex-wrap items-center justify-end gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-400/25 font-label-sm text-label-sm">
+                Recomendado
+              </span>
+<span class="px-2.5 py-1 rounded-full bg-primary-container/15 text-primary font-label-sm text-label-sm">
+                Android 7+
+              </span>
+</div>
 </div>
 <h2 class="font-title-md text-title-md text-on-surface mb-2">
             Android TV / Fire TV / TV Box
@@ -249,24 +268,23 @@
 <p class="font-body-md text-body-md text-on-surface-variant mb-4">
             APK otimizado para controle remoto, tela cheia e sem anúncios.
           </p>
-<div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-lowest/90 border border-outline-variant/25 text-on-surface-variant font-body-sm text-body-sm mono-pill break-all">
+<div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#070b14]/90 border border-white/10 text-on-surface-variant font-body-sm text-body-sm mono-pill break-all">
 <span class="material-symbols-outlined text-primary" style="font-size: 15px;">inventory_2</span>
 <span>PennerFlix_AndroidTV.apk</span>
 </div>
 </div>
-<a class="btn-download w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg bg-secondary-container text-on-secondary-fixed font-label-lg text-label-lg" href="https://github.com/renatopenner/penner-apps/releases/download/pennerflix/PennerFlix_AndroidTV.apk" rel="noopener noreferrer" target="_blank">
-<span class="material-symbols-outlined" style="font-size: 18px;">download</span>
-<span>Baixar do GitHub</span>
+<a class="btn-download w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-[#002113] font-label-lg text-label-lg" href="https://github.com/renatopenner/penner-apps/releases/download/pennerflix/PennerFlix_AndroidTV.apk" rel="noopener noreferrer" target="_blank">
+<span>⬇ Baixar Agora</span>
 </a>
 </article>
 <!-- Card 3: PennerFlix para Windows PC -->
 <article class="download-card glass-card rounded-xl p-6 flex flex-col justify-between gap-5" data-categories="todos windows">
 <div>
 <div class="flex items-start justify-between gap-3 mb-4">
-<div class="w-12 h-12 rounded-xl bg-primary-container/15 border border-primary-container/25 flex items-center justify-center text-primary">
-<span class="material-symbols-outlined" style="font-size: 26px;">desktop_windows</span>
+<div class="w-13 h-13 p-3 rounded-xl bg-sky-500/15 border border-sky-400/25 flex items-center justify-center text-sky-400">
+<span class="material-symbols-outlined" style="font-size: 28px;">desktop_windows</span>
 </div>
-<span class="px-3 py-1 rounded-full bg-primary-container/15 text-primary font-label-sm text-label-sm">
+<span class="px-3 py-1 rounded-full bg-sky-500/15 text-sky-300 font-label-sm text-label-sm">
               Windows 10/11
             </span>
 </div>
@@ -276,24 +294,23 @@
 <p class="font-body-md text-body-md text-on-surface-variant mb-4">
             App completo para assistir no PC, com ícone próprio, atalho na Área de Trabalho e desinstalador.
           </p>
-<div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-lowest/90 border border-outline-variant/25 text-on-surface-variant font-body-sm text-body-sm mono-pill break-all">
+<div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#070b14]/90 border border-white/10 text-on-surface-variant font-body-sm text-body-sm mono-pill break-all">
 <span class="material-symbols-outlined text-primary" style="font-size: 15px;">inventory_2</span>
 <span>Instalador_PennerFlix_Windows.exe</span>
 </div>
 </div>
-<a class="btn-download w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg bg-secondary-container text-on-secondary-fixed font-label-lg text-label-lg" href="https://github.com/renatopenner/penner-apps/releases/download/pennerflix/Instalador_PennerFlix_Windows.exe" rel="noopener noreferrer" target="_blank">
-<span class="material-symbols-outlined" style="font-size: 18px;">download</span>
-<span>Baixar do GitHub</span>
+<a class="btn-download w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-[#002113] font-label-lg text-label-lg" href="https://github.com/renatopenner/penner-apps/releases/download/pennerflix/Instalador_PennerFlix_Windows.exe" rel="noopener noreferrer" target="_blank">
+<span>⬇ Baixar Agora</span>
 </a>
 </article>
 <!-- Card 4: Windows Auto-Fallback Launcher -->
 <article class="download-card glass-card rounded-xl p-6 flex flex-col justify-between gap-5" data-categories="todos windows">
 <div>
 <div class="flex items-start justify-between gap-3 mb-4">
-<div class="w-12 h-12 rounded-xl bg-primary-container/15 border border-primary-container/25 flex items-center justify-center text-primary">
-<span class="material-symbols-outlined" style="font-size: 26px;">bolt</span>
+<div class="w-13 h-13 p-3 rounded-xl bg-sky-500/15 border border-sky-400/25 flex items-center justify-center text-sky-400">
+<span class="material-symbols-outlined" style="font-size: 28px;">bolt</span>
 </div>
-<span class="px-3 py-1 rounded-full bg-primary-container/15 text-primary font-label-sm text-label-sm">
+<span class="px-3 py-1 rounded-full bg-sky-500/15 text-sky-300 font-label-sm text-label-sm">
               Windows 10/11
             </span>
 </div>
@@ -303,24 +320,23 @@
 <p class="font-body-md text-body-md text-on-surface-variant mb-4">
             Launcher leve sem alterar o Jellyfin original: detecta LAN automaticamente e alterna entre 8 fallbacks P2P.
           </p>
-<div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-lowest/90 border border-outline-variant/25 text-on-surface-variant font-body-sm text-body-sm mono-pill break-all">
+<div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#070b14]/90 border border-white/10 text-on-surface-variant font-body-sm text-body-sm mono-pill break-all">
 <span class="material-symbols-outlined text-primary" style="font-size: 15px;">inventory_2</span>
 <span>PennerFlix_Windows_Launcher.exe</span>
 </div>
 </div>
-<a class="btn-download w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg bg-secondary-container text-on-secondary-fixed font-label-lg text-label-lg" href="https://github.com/renatopenner/penner-apps/releases/download/pennerflix/PennerFlix_Windows_Launcher.exe" rel="noopener noreferrer" target="_blank">
-<span class="material-symbols-outlined" style="font-size: 18px;">download</span>
-<span>Baixar do GitHub</span>
+<a class="btn-download w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-[#002113] font-label-lg text-label-lg" href="https://github.com/renatopenner/penner-apps/releases/download/pennerflix/PennerFlix_Windows_Launcher.exe" rel="noopener noreferrer" target="_blank">
+<span>⬇ Baixar Agora</span>
 </a>
 </article>
 <!-- Card 5: Instalador das TVs via Windows -->
 <article class="download-card glass-card rounded-xl p-6 flex flex-col justify-between gap-5" data-categories="todos windows smart-tv">
 <div>
 <div class="flex items-start justify-between gap-3 mb-4">
-<div class="w-12 h-12 rounded-xl bg-primary-container/15 border border-primary-container/25 flex items-center justify-center text-primary">
-<span class="material-symbols-outlined" style="font-size: 26px;">cast_connected</span>
+<div class="w-13 h-13 p-3 rounded-xl bg-sky-500/15 border border-sky-400/25 flex items-center justify-center text-sky-400">
+<span class="material-symbols-outlined" style="font-size: 28px;">cast_connected</span>
 </div>
-<span class="px-3 py-1 rounded-full bg-primary-container/15 text-primary font-label-sm text-label-sm">
+<span class="px-3 py-1 rounded-full bg-sky-500/15 text-sky-300 font-label-sm text-label-sm">
               Windows 10/11
             </span>
 </div>
@@ -330,24 +346,23 @@
 <p class="font-body-md text-body-md text-on-surface-variant mb-4">
             Localiza as TVs na rede local e instala automaticamente em Samsung (Tizen) e Android TV / Fire TV.
           </p>
-<div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-lowest/90 border border-outline-variant/25 text-on-surface-variant font-body-sm text-body-sm mono-pill break-all">
+<div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#070b14]/90 border border-white/10 text-on-surface-variant font-body-sm text-body-sm mono-pill break-all">
 <span class="material-symbols-outlined text-primary" style="font-size: 15px;">inventory_2</span>
 <span>Instalador_PennerFlix_TV.exe</span>
 </div>
 </div>
-<a class="btn-download w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg bg-secondary-container text-on-secondary-fixed font-label-lg text-label-lg" href="https://github.com/renatopenner/penner-apps/releases/download/pennerflix/Instalador_PennerFlix_TV.exe" rel="noopener noreferrer" target="_blank">
-<span class="material-symbols-outlined" style="font-size: 18px;">download</span>
-<span>Baixar do GitHub</span>
+<a class="btn-download w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-[#002113] font-label-lg text-label-lg" href="https://github.com/renatopenner/penner-apps/releases/download/pennerflix/Instalador_PennerFlix_TV.exe" rel="noopener noreferrer" target="_blank">
+<span>⬇ Baixar Agora</span>
 </a>
 </article>
 <!-- Card 6: Samsung Smart TV -->
 <article class="download-card glass-card rounded-xl p-6 flex flex-col justify-between gap-5" data-categories="todos smart-tv">
 <div>
 <div class="flex items-start justify-between gap-3 mb-4">
-<div class="w-12 h-12 rounded-xl bg-primary-container/15 border border-primary-container/25 flex items-center justify-center text-primary">
-<span class="material-symbols-outlined" style="font-size: 26px;">connected_tv</span>
+<div class="w-13 h-13 p-3 rounded-xl bg-indigo-500/15 border border-indigo-400/25 flex items-center justify-center text-indigo-300">
+<span class="material-symbols-outlined" style="font-size: 28px;">connected_tv</span>
 </div>
-<span class="px-3 py-1 rounded-full bg-primary-container/15 text-primary font-label-sm text-label-sm">
+<span class="px-3 py-1 rounded-full bg-indigo-500/15 text-indigo-300 font-label-sm text-label-sm">
               Tizen 5.0+
             </span>
 </div>
@@ -357,24 +372,23 @@
 <p class="font-body-md text-body-md text-on-surface-variant mb-4">
             Pacote .wgt para instalar via Tizen Studio ou modo desenvolvedor.
           </p>
-<div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-lowest/90 border border-outline-variant/25 text-on-surface-variant font-body-sm text-body-sm mono-pill break-all">
+<div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#070b14]/90 border border-white/10 text-on-surface-variant font-body-sm text-body-sm mono-pill break-all">
 <span class="material-symbols-outlined text-primary" style="font-size: 15px;">inventory_2</span>
 <span>PennerFlix_Samsung_Tizen.wgt</span>
 </div>
 </div>
-<a class="btn-download w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg bg-secondary-container text-on-secondary-fixed font-label-lg text-label-lg" href="https://github.com/renatopenner/penner-apps/releases/download/pennerflix/PennerFlix_Samsung_Tizen.wgt" rel="noopener noreferrer" target="_blank">
-<span class="material-symbols-outlined" style="font-size: 18px;">download</span>
-<span>Baixar do GitHub</span>
+<a class="btn-download w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-[#002113] font-label-lg text-label-lg" href="https://github.com/renatopenner/penner-apps/releases/download/pennerflix/PennerFlix_Samsung_Tizen.wgt" rel="noopener noreferrer" target="_blank">
+<span>⬇ Baixar Agora</span>
 </a>
 </article>
 <!-- Card 7: Leia-me da Instalação -->
 <article class="download-card glass-card rounded-xl p-6 flex flex-col justify-between gap-5 md:col-span-2 lg:col-span-1" data-categories="todos guias">
 <div>
 <div class="flex items-start justify-between gap-3 mb-4">
-<div class="w-12 h-12 rounded-xl bg-tertiary-container/15 border border-tertiary-container/25 flex items-center justify-center text-tertiary">
-<span class="material-symbols-outlined" style="font-size: 26px;">description</span>
+<div class="w-13 h-13 p-3 rounded-xl bg-amber-500/15 border border-amber-400/25 flex items-center justify-center text-amber-300">
+<span class="material-symbols-outlined" style="font-size: 28px;">description</span>
 </div>
-<span class="px-3 py-1 rounded-full bg-tertiary-container/15 text-tertiary font-label-sm text-label-sm">
+<span class="px-3 py-1 rounded-full bg-amber-500/15 text-amber-300 font-label-sm text-label-sm">
               Guia TXT
             </span>
 </div>
@@ -384,18 +398,17 @@
 <p class="font-body-md text-body-md text-on-surface-variant mb-4">
             Passo a passo rápido de instalação na Smart TV e no Windows.
           </p>
-<div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-lowest/90 border border-outline-variant/25 text-on-surface-variant font-body-sm text-body-sm mono-pill break-all">
-<span class="material-symbols-outlined text-tertiary" style="font-size: 15px;">article</span>
+<div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#070b14]/90 border border-white/10 text-on-surface-variant font-body-sm text-body-sm mono-pill break-all">
+<span class="material-symbols-outlined text-amber-300" style="font-size: 15px;">article</span>
 <span>LEIA-ME_INSTALACAO_TV.txt</span>
 </div>
 </div>
-<a class="btn-download w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg bg-secondary-container text-on-secondary-fixed font-label-lg text-label-lg" href="https://github.com/renatopenner/penner-apps/releases/download/pennerflix/LEIA-ME_INSTALACAO_TV.txt" rel="noopener noreferrer" target="_blank">
-<span class="material-symbols-outlined" style="font-size: 18px;">download</span>
-<span>Baixar do GitHub</span>
+<a class="btn-download w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-[#002113] font-label-lg text-label-lg" href="https://github.com/renatopenner/penner-apps/releases/download/pennerflix/LEIA-ME_INSTALACAO_TV.txt" rel="noopener noreferrer" target="_blank">
+<span>⬇ Baixar Agora</span>
 </a>
 </article>
 </section>
-<!-- Compact Bottom Section: Outros Serviços Penner Tech -->
+<!-- Compact Bottom Section: Penner Music + Copy Link -->
 <section class="glass-card rounded-xl p-6 md:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
 <div>
 <p class="font-label-sm text-label-sm text-primary uppercase tracking-wider mb-1">
@@ -410,18 +423,16 @@
 </div>
 <div class="flex flex-wrap items-center gap-3 w-full md:w-auto">
 <a class="flex-1 md:flex-none inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-surface-container-low/80 border border-primary-container/30 text-primary font-label-lg text-label-lg hover:bg-primary-container/15 hover:border-primary-container/60 transition-all duration-200 active:scale-95" href="https://github.com/renatopenner/penner-apps/releases/tag/penner-music" rel="noopener noreferrer" target="_blank">
-<span class="material-symbols-outlined" style="font-size: 18px;">music_note</span>
-<span>Penner Music</span>
+<span>🎵 Penner Music (Navidrome)</span>
 </a>
-<button class="flex-1 md:flex-none inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-surface-container-high text-on-surface border border-outline-variant/30 font-label-lg text-label-lg hover:border-primary-container/40 hover:text-primary transition-all duration-200 active:scale-95" id="copy-link-btn" type="button">
-<span class="material-symbols-outlined" style="font-size: 18px;">share</span>
-<span id="copy-link-text">Copiar link desta página</span>
+<button class="flex-1 md:flex-none inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-surface-container-high text-on-surface border border-white/10 font-label-lg text-label-lg hover:border-primary-container/40 hover:text-primary transition-all duration-200 active:scale-95" id="copy-link-btn" type="button">
+<span id="copy-link-text">🔗 Copiar link desta página</span>
 </button>
 </div>
 </section>
 </main>
 <!-- Footer -->
-<footer class="w-full bg-surface-container-low/75 backdrop-blur-md mt-auto">
+<footer class="w-full bg-[#070b14]/90 border-t border-white/5 mt-auto">
 <div class="w-full max-w-7xl mx-auto px-4 md:px-8 py-6 flex flex-col md:flex-row items-center justify-between gap-4">
 <p class="font-body-sm text-body-sm text-on-surface-variant text-center md:text-left">
         © 2025 Penner Tech. Todos os direitos reservados.
@@ -445,7 +456,7 @@
       const cards = document.querySelectorAll('.download-card');
 
       const activeClasses = ['bg-primary-container', 'text-on-primary-fixed', 'shadow-sm'];
-      const inactiveClasses = ['bg-surface-container/75', 'text-on-surface-variant', 'border', 'border-outline-variant/30', 'hover:text-primary', 'hover:border-primary-container/40'];
+      const inactiveClasses = ['bg-[#111827]/80', 'text-on-surface-variant', 'border', 'border-white/10', 'hover:text-primary', 'hover:border-primary-container/40'];
 
       filterTabs.forEach(tab => {
         tab.addEventListener('click', () => {
@@ -473,7 +484,7 @@
         const url = window.location.href;
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(url).then(() => {
-            buttonTextEl.textContent = 'Link copiado!';
+            buttonTextEl.textContent = '✅ Link copiado!';
             setTimeout(() => {
               buttonTextEl.textContent = originalText;
             }, 2200);
@@ -484,7 +495,7 @@
       const copyBtn = document.getElementById('copy-link-btn');
       const copyText = document.getElementById('copy-link-text');
       if (copyBtn && copyText) {
-        copyBtn.addEventListener('click', () => copyPageLink(copyText, 'Copiar link desta página'));
+        copyBtn.addEventListener('click', () => copyPageLink(copyText, '🔗 Copiar link desta página'));
       }
 
       const footerCopyBtn = document.getElementById('footer-copy-btn');
